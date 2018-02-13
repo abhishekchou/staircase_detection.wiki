@@ -1,5 +1,6 @@
 # Introduction
 * [Method Description](https://github.com/abhishekchou/staircase_detection/wiki/Whats-happening)
+* [Environment Assumptions](https://github.com/abhishekchou/staircase_detection/wiki/assumptions)
 * [Installation Instructions](https://github.com/abhishekchou/staircase_detection/wiki/Installation)
 * [Launch Instructions](https://github.com/abhishekchou/staircase_detection/wiki/Launch)
 * [Visualize Results](https://github.com/abhishekchou/staircase_detection/wiki/Results)
