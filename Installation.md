@@ -15,7 +15,7 @@ mon launch centauro_launch robot_sim_perception_centauro.launch
 ```
 
 ### Staircase Detection Package
-* Clone repo in root catkin workspace:
+* Clone repository:
 ```
 cd 
 cd <catkin_workspace>/src
