@@ -14,7 +14,7 @@ rosservice call /robotcontrol/set_laser_speed 2
 mon launch centauro_launch robot_sim_perception_centauro.launch
 ```
 
-### Download the Staircase Detection Package
+### Staircase Detection Package
 * Clone repo in root catkin workspace:
 ```
 cd 
