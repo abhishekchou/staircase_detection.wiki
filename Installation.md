@@ -19,6 +19,6 @@ mon launch centauro_launch robot_sim_perception_centauro.launch
 ```
 cd 
 cd <catkin_workspace>/src
-git clone <repository-link>
+git clone https://github.com/abhishekchou/staircase_detection.git
 catkin build staircase_detection
 ```
